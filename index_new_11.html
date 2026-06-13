@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Finanzberater Graz | Mario Friedl – FMA-registriert, kein Bankberater</title>
+<meta name="description" content="Finanzberater Graz – FMA-registriert (GISA 35679738), kein Bankberater. Geld richtig anlegen, Pensionsvorsorge, Immobilienfinanzierung. Kostenlose Erstberatung. Mario Friedl, Graz.">
+<link rel="canonical" href="https://finanzberater-friedl.info/">
+<meta property="og:title" content="Mario Friedl – Finanzberater Graz">
+<meta property="og:description" content="Kein Bankberater. Kein Druck. Nur ein Plan, der zu deinem Leben passt.">
+<meta property="og:url" content="https://finanzberater-friedl.info/">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════ */
+:root {
+  --gold:    #C8973B;
+  --gold2:   #E8B84B;
+  --ink:     #0e1720;
+  --ink2:    #162030;
+  --cream:   #f0ede8;
+  --off:     #f8f6f3;
+  --white:   #ffffff;
+  --muted:   #5a6672;
+  --border:  rgba(14,23,32,.1);
+  --green:   #0cac6a;
+  --r:       16px;
+  --rsm:     8px;
+  --shadow:  0 4px 20px rgba(14,23,32,.08);
+  --shadow2: 0 12px 48px rgba(14,23,32,.14);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--white);
+  color: var(--ink);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img { display: block; max-width: 100%; }
+a { text-decoration: none; }
+
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+/* ═══════════════════════════════════════
+   NAV
+═══════════════════════════════════════ */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+  background: rgba(14,23,32,.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(200,151,59,.15);
+  padding: 0 28px;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 1.05rem; color: var(--white); letter-spacing: -.3px;
+}
+.nav-logo-badge {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; font-weight: 900; color: var(--ink);
+}
+.nav-links {
+  display: flex; align-items: center; gap: 6px;
+  list-style: none;
+}
+.nav-links a {
+  color: rgba(255,255,255,.7); font-size: .88rem; font-weight: 600;
+  padding: 7px 12px; border-radius: var(--rsm);
+  transition: color .2s, background .2s;
+}
+.nav-links a:hover { color: var(--white); background: rgba(255,255,255,.06); }
+.nav-cta {
+  background: linear-gradient(135deg, var(--gold), var(--gold2)) !important;
+  color: var(--ink) !important; font-weight: 700 !important;
+  padding: 8px 18px !important; border-radius: var(--rsm) !important;
+}
+.nav-cta:hover { opacity: .9; background: var(--gold2) !important; }
+
+/* Quiz Nav Button */
+.nav-quiz-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(200,151,59,.12);
+  border: 1px solid rgba(200,151,59,.4);
+  color: var(--gold2) !important;
+  font-weight: 700 !important; font-size: .82rem !important;
+  padding: 7px 14px !important;
+  border-radius: 20px !important;
+  transition: all .2s !important;
+}
+.nav-quiz-btn:hover {
+  background: rgba(200,151,59,.22) !important;
+  border-color: var(--gold) !important;
+  color: var(--gold2) !important;
+}
+
+/* Nav Dropdown */
+.nav-dropdown { position: relative; }
+.nav-drop-btn {
+  color: rgba(255,255,255,.7); font-size: .88rem; font-weight: 600;
+  padding: 7px 12px; border-radius: var(--rsm);
+  transition: color .2s, background .2s; cursor: pointer;
+  display: flex; align-items: center; gap: 3px;
+}
+.nav-dropdown:hover .nav-drop-btn { color: var(--white); background: rgba(255,255,255,.06); }
+.nav-drop-menu {
+  display: none;
+  position: absolute; top: 100%; left: 0;
+  background: var(--ink2);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 12px; overflow: hidden;
+  min-width: 210px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.4);
+  z-index: 1000;
+  margin-top: 6px;
+}
+.nav-dropdown:hover .nav-drop-menu { display: block; }
+.nav-drop-menu a {
+  display: block !important;
+  color: rgba(255,255,255,.65) !important;
+  font-size: .86rem !important; font-weight: 600 !important;
+  padding: 11px 18px !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid rgba(255,255,255,.05) !important;
+  transition: all .15s !important;
+  background: none !important;
+}
+.nav-drop-menu a:last-child { border-bottom: none !important; }
+.nav-drop-menu a:hover { background: rgba(200,151,59,.1) !important; color: var(--gold2) !important; }
+
+/* Leistungen image cards */
+.leist-img {
+  width: 100%; height: 160px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  margin: -32px -24px 20px;
+  width: calc(100% + 48px);
+  display: block;
+}
+.leist-card { padding-top: 0; overflow: hidden; }
+
+.mobile-btn {
+  display: none; background: none; border: none;
+  color: var(--white); font-size: 1.5rem; cursor: pointer;
+}
+.mobile-menu {
+  display: none; position: fixed; top: 64px; left: 0; right: 0; z-index: 998;
+  background: var(--ink2); padding: 16px 20px;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+  flex-direction: column; gap: 4px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  color: rgba(255,255,255,.75); font-size: .95rem; font-weight: 600;
+  padding: 12px 14px; border-radius: var(--rsm);
+}
+.mobile-menu a:hover { background: rgba(255,255,255,.06); }
+.mobile-menu .m-cta {
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink) !important; font-weight: 700 !important;
+  text-align: center; margin-top: 8px;
+}
+
+@media(max-width: 900px) {
+  .nav-links { display: none; }
+  .mobile-btn { display: block; }
+}
+
+/* ═══ HERO PHOTO (Uhrturm fullwidth top) ═══ */
+.hero-photo {
+  width: 100%; height: 420px;
+  position: relative; overflow: hidden;
+  flex-shrink: 0;
+}
+.hero-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center 40%;
+  display: block;
+}
+.hero-photo-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(14,23,32,.15) 0%, rgba(14,23,32,.55) 100%);
+}
+.hero-photo-badge {
+  position: absolute; bottom: 20px; left: 28px;
+  background: rgba(14,23,32,.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(200,151,59,.4);
+  border-radius: 20px; padding: 7px 16px;
+  font-size: .75rem; font-weight: 700; color: var(--gold);
+  letter-spacing: 1px; text-transform: uppercase;
+}
+.hero-content {
+  display: grid; grid-template-columns: 1fr 1fr;
+  width: 100%; flex: 1;
+}
+@media(max-width: 900px) {
+  .hero-photo { height: 260px; }
+  .hero-content { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════
+   HERO — SPLIT: TEXT LEFT / PHOTO RIGHT
+═══════════════════════════════════════ */
+.hero {
+  min-height: 100vh;
+  background: var(--ink);
+  padding-top: 64px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Left: text */
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 80px 56px 80px 80px;
+  position: relative; z-index: 2;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .72rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 24px;
+}
+.hero-eyebrow-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--gold); animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .5; transform: scale(1.4); }
+}
+.hero-h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 900; color: var(--white);
+  line-height: 1.1; margin-bottom: 28px;
+  letter-spacing: -.02em;
+}
+.hero-h1 em {
+  font-style: italic; color: var(--gold);
+  display: block;
+}
+.hero-hook {
+  font-size: 1.05rem; color: rgba(255,255,255,.65);
+  line-height: 1.8; margin-bottom: 36px;
+  max-width: 480px;
+}
+.hero-hook strong { color: var(--white); }
+
+.hero-ctas {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.btn-gold {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-weight: 700; font-size: .95rem;
+  padding: 14px 28px; border-radius: var(--rsm);
+  border: none; cursor: pointer; font-family: 'Outfit', sans-serif;
+  box-shadow: 0 6px 24px rgba(200,151,59,.35);
+  transition: all .2s;
+}
+.btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(200,151,59,.45); }
+.btn-ghost {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,.06);
+  border: 1.5px solid rgba(255,255,255,.15);
+  color: rgba(255,255,255,.8); font-weight: 600; font-size: .95rem;
+  padding: 14px 28px; border-radius: var(--rsm);
+  transition: all .2s; cursor: pointer; font-family: 'Outfit', sans-serif;
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+.hero-trust {
+  display: flex; gap: 20px; flex-wrap: wrap;
+}
+.ht-item {
+  display: flex; align-items: center; gap: 7px;
+  font-size: .8rem; color: rgba(255,255,255,.4); font-weight: 600;
+}
+.ht-icon {
+  width: 18px; height: 18px; border-radius: 50%;
+  background: var(--green);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .5rem; color: white; flex-shrink: 0;
+}
+
+/* Right: photo stacked */
+.hero-right {
+  position: relative;
+  overflow: hidden;
+}
+.hero-right-photo {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center top;
+  filter: brightness(.75);
+}
+.hero-right-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to right, var(--ink) 0%, transparent 40%, transparent 60%, rgba(14,23,32,.4) 100%);
+}
+.hero-right-card {
+  position: absolute; bottom: 40px; right: 32px;
+  background: rgba(14,23,32,.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(200,151,59,.3);
+  border-radius: var(--r);
+  padding: 22px 24px;
+  max-width: 240px;
+}
+.hrc-quote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic; font-size: .95rem; color: var(--white);
+  line-height: 1.5; margin-bottom: 12px;
+}
+.hrc-stats {
+  display: flex; gap: 16px;
+}
+.hrc-stat-num {
+  font-size: 1.4rem; font-weight: 800; color: var(--gold);
+  line-height: 1;
+}
+.hrc-stat-lbl {
+  font-size: .64rem; color: rgba(255,255,255,.38);
+  text-transform: uppercase; letter-spacing: 1px; margin-top: 2px;
+}
+
+@media(max-width: 900px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 60px 24px 48px; }
+  .hero-right { height: 380px; }
+  .hero-right-overlay { background: linear-gradient(to top, var(--ink) 0%, transparent 60%); }
+}
+
+/* ═══════════════════════════════════════
+   TICKER
+═══════════════════════════════════════ */
+.ticker-wrap {
+  background: var(--ink2);
+  border-top: 1px solid rgba(200,151,59,.15);
+  border-bottom: 1px solid rgba(200,151,59,.15);
+  overflow: hidden; padding: 12px 0;
+}
+.ticker-inner {
+  display: flex; gap: 0;
+  animation: ticker 28s linear infinite;
+  white-space: nowrap; width: max-content;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-item {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.45);
+  letter-spacing: 1px; text-transform: uppercase;
+  padding: 0 40px;
+}
+.ticker-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--gold); flex-shrink: 0;
+}
+
+/* ═══════════════════════════════════════
+   STORY SECTION (emotional, scrollable)
+═══════════════════════════════════════ */
+.story-section {
+  padding: 120px 24px;
+  background: var(--off);
+}
+.story-inner {
+  max-width: 900px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+}
+.story-photo-wrap {
+  position: relative;
+}
+.story-photo {
+  width: 100%; border-radius: 20px;
+  object-fit: cover;
+  box-shadow: var(--shadow2);
+}
+.story-badge {
+  position: absolute; bottom: -20px; left: -20px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border-radius: var(--r); padding: 18px 22px;
+  box-shadow: 0 8px 32px rgba(200,151,59,.4);
+}
+.sb-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; font-weight: 900; color: var(--ink); line-height: 1;
+}
+.sb-lbl {
+  font-size: .65rem; font-weight: 700; color: rgba(14,23,32,.6);
+  text-transform: uppercase; letter-spacing: 1px; margin-top: 3px;
+}
+
+.story-text {}
+.story-eyebrow {
+  font-size: .7rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 18px;
+}
+.story-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900; color: var(--ink);
+  line-height: 1.15; margin-bottom: 24px;
+}
+.story-h2 em { color: var(--gold); font-style: italic; }
+
+.story-p {
+  font-size: .97rem; color: var(--muted);
+  line-height: 1.85; margin-bottom: 18px;
+}
+.story-p strong { color: var(--ink); }
+
+.story-milestone {
+  display: flex; gap: 14px; align-items: flex-start;
+  background: var(--white); border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 var(--rsm) var(--rsm) 0;
+  padding: 14px 18px; margin-bottom: 10px;
+  font-size: .9rem; color: var(--muted); line-height: 1.6;
+}
+.story-milestone strong { color: var(--ink); display: block; margin-bottom: 2px; }
+
+.story-cta { margin-top: 28px; }
+
+@media(max-width: 768px) {
+  .story-inner { grid-template-columns: 1fr; gap: 48px; }
+  .story-badge { bottom: -16px; left: 16px; }
+  .story-photo-wrap { padding-bottom: 32px; }
+}
+
+/* ═══════════════════════════════════════
+   DREAM SECTION — 3 Bilder + Text
+═══════════════════════════════════════ */
+.dream-section {
+  padding: 100px 24px;
+  background: var(--ink);
+  overflow: hidden;
+}
+.dream-eyebrow {
+  text-align: center;
+  font-size: .7rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: rgba(200,151,59,.7);
+  margin-bottom: 20px;
+}
+.dream-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; color: var(--white);
+  text-align: center; line-height: 1.2; margin-bottom: 16px;
+}
+.dream-h2 em { color: var(--gold); font-style: italic; }
+.dream-sub {
+  text-align: center; font-size: 1rem;
+  color: rgba(255,255,255,.45); line-height: 1.8;
+  max-width: 560px; margin: 0 auto 60px;
+}
+
+.dream-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  max-width: 1100px; margin: 0 auto;
+}
+.dream-card {
+  position: relative; border-radius: 18px;
+  overflow: hidden; cursor: default;
+}
+.dream-card img {
+  width: 100%; height: 320px;
+  object-fit: cover;
+  transition: transform .6s ease;
+  display: block;
+}
+.dream-card:hover img { transform: scale(1.06); }
+.dream-card-featured {
+  grid-row: auto;
+}
+.dream-card-featured img {
+  height: 320px;
+}
+.dream-card-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(14,23,32,.9) 0%, rgba(14,23,32,.2) 55%, transparent 100%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 24px 22px;
+}
+.dco-label {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.05rem; font-weight: 700; color: var(--white);
+  margin-bottom: 4px;
+}
+.dco-sub {
+  font-size: .78rem; color: rgba(255,255,255,.5); line-height: 1.5;
+}
+.dream-card-featured img { height: 400px; }
+
+.dream-message {
+  max-width: 720px; margin: 48px auto 0;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-style: italic; color: rgba(255,255,255,.55);
+  line-height: 1.7;
+}
+.dream-message strong { color: var(--gold); font-style: normal; font-family: 'Outfit', sans-serif; }
+
+@media(max-width: 768px) {
+  .dream-grid { grid-template-columns: 1fr; }
+  .dream-card img, .dream-card-featured img { height: 280px; }
+}
+
+/* ═══════════════════════════════════════
+   SEMINARE SECTION (Fotos + Credibility)
+═══════════════════════════════════════ */
+.seminar-section {
+  padding: 100px 24px;
+  background: var(--white);
+}
+.seminar-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 20px; margin-bottom: 60px;
+  max-width: 1100px; margin: 0 auto 60px;
+}
+.seminar-photo {
+  border-radius: 18px; overflow: hidden;
+  position: relative;
+}
+.seminar-photo img {
+  width: 100%; height: 320px;
+  object-fit: cover; transition: transform .5s;
+}
+.seminar-photo:hover img { transform: scale(1.04); }
+.seminar-photo-label {
+  position: absolute; bottom: 60px; left: 16px;
+  background: rgba(14,23,32,.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(200,151,59,.3);
+  border-radius: var(--rsm);
+  padding: 7px 14px; font-size: .75rem; font-weight: 700;
+  color: var(--gold); letter-spacing: 1px; text-transform: uppercase;
+}
+.seminar-photo-btn {
+  position: absolute; bottom: 16px; left: 16px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-size: .8rem; font-weight: 700;
+  padding: 9px 18px; border-radius: var(--rsm);
+  transition: all .2s; font-family: 'Outfit', sans-serif;
+  box-shadow: 0 4px 14px rgba(200,151,59,.35);
+}
+.seminar-photo-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(200,151,59,.45); }
+
+.seminar-text-wrap {
+  max-width: 860px; margin: 0 auto; text-align: center;
+}
+.seminar-eyebrow {
+  font-size: .7rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 16px;
+}
+.seminar-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900; color: var(--ink);
+  line-height: 1.2; margin-bottom: 20px;
+}
+.seminar-h2 em { color: var(--gold); font-style: italic; }
+.seminar-p {
+  font-size: 1rem; color: var(--muted);
+  line-height: 1.8; max-width: 640px; margin: 0 auto 36px;
+}
+
+.impact-row {
+  display: flex; justify-content: center; gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--r); overflow: hidden;
+  max-width: 680px; margin: 0 auto;
+}
+.impact-item {
+  flex: 1; text-align: center;
+  padding: 24px 16px;
+  border-right: 1px solid var(--border);
+}
+.impact-item:last-child { border-right: none; }
+.impact-num {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 800; color: var(--gold); line-height: 1; margin-bottom: 6px;
+}
+.impact-lbl { font-size: .78rem; color: var(--muted); font-weight: 600; }
+
+@media(max-width: 640px) {
+  .seminar-grid { grid-template-columns: 1fr; }
+  .impact-row { flex-wrap: wrap; }
+  .impact-item { flex: 0 0 50%; border-bottom: 1px solid var(--border); }
+  .impact-item:nth-child(2n) { border-right: none; }
+}
+
+/* ═══════════════════════════════════════
+   QUIZ SECTION — Finanz-Check
+═══════════════════════════════════════ */
+.quiz-section {
+  padding: 100px 24px;
+  background: linear-gradient(160deg, var(--ink) 0%, #1a2535 100%);
+  position: relative; overflow: hidden;
+}
+.quiz-section::before {
+  content: '';
+  position: absolute; top: -200px; right: -200px;
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,151,59,.08), transparent 70%);
+  pointer-events: none;
+}
+
+.quiz-header { text-align: center; margin-bottom: 56px; }
+.quiz-eyebrow {
+  font-size: .7rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: rgba(200,151,59,.7);
+  margin-bottom: 16px;
+}
+.quiz-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; color: var(--white);
+  line-height: 1.2; margin-bottom: 16px;
+}
+.quiz-h2 em { color: var(--gold); font-style: italic; }
+.quiz-desc {
+  font-size: 1rem; color: rgba(255,255,255,.45);
+  max-width: 520px; margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* Quiz wrapper */
+.quiz-wrap {
+  max-width: 720px; margin: 0 auto;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 24px;
+  padding: 44px 48px;
+  position: relative;
+}
+
+/* Progress bar */
+.quiz-progress {
+  display: flex; align-items: center; gap: 14px;
+  margin-bottom: 36px;
+}
+.qp-track {
+  flex: 1; height: 4px;
+  background: rgba(255,255,255,.08);
+  border-radius: 2px; overflow: hidden;
+}
+.qp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold2));
+  border-radius: 2px;
+  transition: width .4s ease;
+}
+.qp-label {
+  font-size: .72rem; font-weight: 700;
+  color: rgba(255,255,255,.35); white-space: nowrap;
+}
+
+/* Question */
+.quiz-q {
+  display: none;
+  animation: fadeUp .3s ease;
+}
+.quiz-q.active { display: block; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.qnum {
+  font-size: .65rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 12px;
+}
+.qtext {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 700; color: var(--white);
+  line-height: 1.4; margin-bottom: 28px;
+}
+
+.qoptions {
+  display: flex; flex-direction: column; gap: 10px;
+}
+.qopt {
+  display: flex; align-items: center; gap: 14px;
+  background: rgba(255,255,255,.04);
+  border: 1.5px solid rgba(255,255,255,.1);
+  border-radius: 12px; padding: 15px 18px;
+  cursor: pointer; transition: all .2s;
+  font-size: .92rem; color: rgba(255,255,255,.75);
+  font-weight: 500;
+}
+.qopt:hover {
+  background: rgba(200,151,59,.1);
+  border-color: rgba(200,151,59,.4);
+  color: var(--white);
+}
+.qopt.selected {
+  background: rgba(200,151,59,.15);
+  border-color: var(--gold);
+  color: var(--white);
+}
+.qopt-icon {
+  width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0;
+  background: rgba(255,255,255,.07);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+}
+
+/* Quiz Nav Buttons */
+.quiz-nav {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: 28px;
+}
+.qbtn-back {
+  background: none; border: 1.5px solid rgba(255,255,255,.12);
+  color: rgba(255,255,255,.4); font-family: 'Outfit', sans-serif;
+  font-size: .88rem; font-weight: 600;
+  padding: 10px 20px; border-radius: var(--rsm); cursor: pointer;
+  transition: all .2s;
+}
+.qbtn-back:hover { border-color: rgba(255,255,255,.3); color: rgba(255,255,255,.7); }
+.qbtn-next {
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border: none; color: var(--ink); font-family: 'Outfit', sans-serif;
+  font-size: .95rem; font-weight: 700;
+  padding: 12px 28px; border-radius: var(--rsm); cursor: pointer;
+  transition: all .2s; display: flex; align-items: center; gap: 8px;
+}
+.qbtn-next:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(200,151,59,.35); }
+.qbtn-next:disabled { opacity: .35; cursor: not-allowed; transform: none; box-shadow: none; }
+
+/* Lead Capture (last step) */
+.quiz-lead { display: none; animation: fadeUp .3s ease; }
+.quiz-lead.active { display: block; }
+.ql-intro {
+  font-size: .95rem; color: rgba(255,255,255,.55);
+  line-height: 1.7; margin-bottom: 24px;
+}
+.ql-intro strong { color: var(--white); }
+.quiz-form { display: flex; flex-direction: column; gap: 14px; }
+.qf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.qf-group { display: flex; flex-direction: column; gap: 6px; }
+.qf-group label {
+  font-size: .72rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: rgba(255,255,255,.35);
+}
+.qf-group input, .qf-group select {
+  background: rgba(255,255,255,.07);
+  border: 1.5px solid rgba(255,255,255,.1);
+  border-radius: 10px; padding: 12px 16px;
+  font-size: .9rem; color: var(--white);
+  font-family: 'Outfit', sans-serif; outline: none;
+  transition: border-color .2s;
+  -webkit-appearance: none;
+}
+.qf-group input:focus, .qf-group select:focus {
+  border-color: var(--gold); background: rgba(255,255,255,.1);
+}
+.qf-group input::placeholder { color: rgba(255,255,255,.2); }
+.qf-group select option { background: #1a2535; color: var(--white); }
+.qf-privacy {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: .8rem; color: rgba(255,255,255,.4); line-height: 1.5;
+}
+.qf-privacy input { width: 16px; height: 16px; accent-color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+.qf-submit {
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border: none; color: var(--ink);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem; font-weight: 700;
+  padding: 15px 28px; border-radius: var(--rsm); cursor: pointer;
+  transition: all .2s; width: 100%;
+  box-shadow: 0 6px 24px rgba(200,151,59,.3);
+}
+.qf-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(200,151,59,.45); }
+
+/* Result screen */
+.quiz-result { display: none; animation: fadeUp .3s ease; text-align: center; }
+.quiz-result.active { display: block; }
+.qr-emoji { font-size: 3rem; margin-bottom: 16px; }
+.qr-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem; font-weight: 900; color: var(--white);
+  margin-bottom: 12px; line-height: 1.3;
+}
+.qr-text {
+  font-size: .95rem; color: rgba(255,255,255,.5);
+  line-height: 1.8; margin-bottom: 28px;
+}
+.qr-type-badge {
+  display: inline-block;
+  background: rgba(200,151,59,.15);
+  border: 1px solid rgba(200,151,59,.35);
+  border-radius: 8px; padding: 8px 20px;
+  font-size: .85rem; font-weight: 700; color: var(--gold);
+  margin-bottom: 28px;
+}
+
+/* Score bar */
+.qr-bars { margin: 24px 0 32px; text-align: left; }
+.qr-bar-row { margin-bottom: 14px; }
+.qr-bar-label { display: flex; justify-content: space-between; font-size: .78rem; color: rgba(255,255,255,.45); margin-bottom: 6px; }
+.qr-bar-track { height: 6px; background: rgba(255,255,255,.08); border-radius: 3px; overflow: hidden; }
+.qr-bar-fill { height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2)); transition: width 1s ease .3s; }
+
+@media(max-width: 640px) {
+  .quiz-wrap { padding: 28px 20px; }
+  .qf-row { grid-template-columns: 1fr; }
+}
+
+/* Nav Dropdown */
+.nav-dropdown { position: relative; }
+.nav-drop-btn {
+  color: rgba(255,255,255,.7); font-size: .88rem; font-weight: 600;
+  padding: 7px 12px; border-radius: var(--rsm);
+  transition: color .2s, background .2s; cursor: pointer;
+  display: block;
+}
+.nav-drop-btn:hover { color: var(--white); background: rgba(255,255,255,.06); }
+.nav-drop-menu {
+  display: none;
+  position: absolute; top: calc(100% + 8px); left: 0;
+  background: var(--ink2);
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 12px;
+  min-width: 200px;
+  padding: 8px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.4);
+  z-index: 99;
+}
+.nav-dropdown:hover .nav-drop-menu { display: block; }
+.nav-drop-menu a {
+  display: block; padding: 10px 14px;
+  font-size: .86rem; font-weight: 600;
+  color: rgba(255,255,255,.65);
+  border-radius: var(--rsm);
+  transition: all .15s;
+}
+.nav-drop-menu a:hover { background: rgba(200,151,59,.1); color: var(--gold); }
+
+/* Seminar photo button */
+.seminar-photo-btn {
+  position: absolute; bottom: 16px; right: 16px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-size: .78rem; font-weight: 700;
+  padding: 8px 16px; border-radius: var(--rsm);
+  letter-spacing: .3px;
+  transition: all .2s;
+  box-shadow: 0 4px 14px rgba(200,151,59,.35);
+}
+.seminar-photo-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,151,59,.45); }
+
+/* Leistungen card image */
+.leist-img {
+  width: 100%; height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* Dream grid mobile */
+@media(max-width: 768px) {
+  .dream-grid { grid-template-columns: 1fr; }
+  .dream-card-featured { grid-row: auto; }
+  .dream-card img, .dream-card-featured img { height: 240px; min-height: unset; }
+}
+.leistungen-section {
+  padding: 100px 24px;
+  background: var(--off);
+}
+.section-header { text-align: center; margin-bottom: 60px; }
+.eyebrow {
+  font-size: .7rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 16px;
+}
+.h-display {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; color: var(--ink);
+  line-height: 1.15; margin-bottom: 16px;
+}
+.h-display em { color: var(--gold); font-style: italic; }
+.section-sub {
+  font-size: 1rem; color: var(--muted);
+  max-width: 560px; margin: 0 auto;
+  line-height: 1.8;
+}
+
+.leist-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 16px; max-width: 1100px; margin: 0 auto;
+}
+.leist-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 24px 28px;
+  transition: all .25s;
+  position: relative; overflow: hidden;
+}
+.leist-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0;
+  height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2));
+  transform: scaleX(0); transform-origin: left; transition: transform .3s;
+}
+.leist-card:hover { transform: translateY(-4px); box-shadow: var(--shadow2); }
+.leist-card:hover::before { transform: scaleX(1); }
+.leist-icon { font-size: 1.8rem; margin-bottom: 18px; display: block; }
+.leist-title {
+  font-size: 1rem; font-weight: 700; color: var(--ink);
+  margin-bottom: 10px; letter-spacing: -.2px;
+}
+.leist-text {
+  font-size: .85rem; color: var(--muted); line-height: 1.7;
+  margin-bottom: 20px;
+}
+.leist-link {
+  font-size: .8rem; font-weight: 700; color: var(--gold);
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(200,151,59,.08);
+  border: 1px solid rgba(200,151,59,.25);
+  border-radius: var(--rsm); padding: 7px 13px;
+  transition: all .2s; cursor: pointer;
+  font-family: 'Outfit', sans-serif;
+}
+.leist-link:hover { background: rgba(200,151,59,.15); border-color: var(--gold); gap: 8px; }
+
+@media(max-width: 900px) { .leist-grid { grid-template-columns: 1fr 1fr; } }
+@media(max-width: 520px) { .leist-grid { grid-template-columns: 1fr; } }
+
+/* ═══════════════════════════════════════
+   WHY / USP
+═══════════════════════════════════════ */
+.why-section {
+  padding: 100px 24px;
+  background: var(--ink);
+}
+.why-section .h-display { color: var(--white); }
+.why-section .section-sub { color: rgba(255,255,255,.4); }
+.why-section .eyebrow { color: rgba(200,151,59,.7); }
+
+.why-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 16px; max-width: 1100px; margin: 0 auto;
+}
+.why-card {
+  background: rgba(255,255,255,.035);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 18px; padding: 32px 26px;
+  transition: all .25s;
+}
+.why-card:hover {
+  background: rgba(200,151,59,.07);
+  border-color: rgba(200,151,59,.25);
+  transform: translateY(-3px);
+}
+.why-icon {
+  width: 48px; height: 48px; border-radius: var(--rsm);
+  background: rgba(200,151,59,.12);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin-bottom: 20px;
+}
+.why-card h3 {
+  font-size: 1rem; font-weight: 700; color: var(--white);
+  margin-bottom: 10px; letter-spacing: -.2px;
+}
+.why-card p { font-size: .87rem; color: rgba(255,255,255,.38); line-height: 1.75; }
+
+@media(max-width: 900px) { .why-grid { grid-template-columns: 1fr 1fr; } }
+@media(max-width: 520px) { .why-grid { grid-template-columns: 1fr; } }
+
+/* ── Why Compare ── */
+.why-compare {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; max-width: 900px; margin: 0 auto;
+}
+.wc-col {
+  border-radius: 20px; padding: 32px 28px;
+  position: relative;
+}
+.wc-bound {
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.07);
+}
+.wc-free {
+  background: rgba(200,151,59,.08);
+  border: 1px solid rgba(200,151,59,.3);
+}
+.wc-badge {
+  position: absolute; top: -12px; left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-size: .7rem; font-weight: 800;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  padding: 4px 14px; border-radius: 20px;
+  white-space: nowrap;
+}
+.wc-header { margin-bottom: 22px; }
+.wc-icon { font-size: 1.6rem; margin-bottom: 10px; }
+.wc-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.05rem; font-weight: 700; color: var(--white);
+  margin-bottom: 4px;
+}
+.wc-sub { font-size: .78rem; color: rgba(255,255,255,.35); }
+.wc-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.wc-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: .87rem; line-height: 1.6;
+}
+.wc-neg { color: rgba(255,255,255,.35); }
+.wc-pos { color: rgba(255,255,255,.75); }
+.wc-dot {
+  width: 18px; height: 18px; border-radius: 50%;
+  flex-shrink: 0; margin-top: 2px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .6rem;
+}
+.wc-neg .wc-dot {
+  background: rgba(255,255,255,.08);
+  position: relative;
+}
+.wc-neg .wc-dot::after {
+  content: '–'; color: rgba(255,255,255,.3); font-weight: 700; font-size: .7rem;
+}
+.wc-pos .wc-dot {
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  position: relative;
+}
+.wc-pos .wc-dot::after {
+  content: '✓'; color: var(--ink); font-weight: 800; font-size: .6rem;
+}
+@media(max-width: 640px) {
+  .why-compare { grid-template-columns: 1fr; }
+  .wc-badge { font-size: .65rem; }
+}
+
+/* ═══════════════════════════════════════
+   PROCESS
+═══════════════════════════════════════ */
+.process-section { padding: 100px 24px; background: var(--off); }
+.process-timeline {
+  max-width: 760px; margin: 56px auto 0;
+  position: relative;
+}
+.process-timeline::before {
+  content: ''; position: absolute; left: 33px; top: 0; bottom: 0;
+  width: 1px; background: linear-gradient(to bottom, var(--gold), rgba(200,151,59,.06));
+}
+.process-step {
+  display: flex; gap: 32px; padding-bottom: 44px; position: relative;
+}
+.process-step:last-child { padding-bottom: 0; }
+.step-dot {
+  width: 66px; height: 66px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; font-weight: 800; color: var(--ink);
+  box-shadow: 0 6px 20px rgba(200,151,59,.28);
+  position: relative; z-index: 1;
+}
+.step-content { padding-top: 12px; }
+.step-content h3 {
+  font-size: 1.05rem; font-weight: 700; color: var(--ink);
+  margin-bottom: 6px;
+}
+.step-content p { font-size: .9rem; color: var(--muted); line-height: 1.75; }
+
+/* ═══════════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════════ */
+.testi-section { padding: 100px 24px; background: var(--white); }
+.testi-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 20px; max-width: 1100px; margin: 0 auto;
+}
+.testi-card {
+  background: var(--off);
+  border: 1px solid var(--border);
+  border-radius: 18px; padding: 32px 28px;
+  position: relative;
+}
+.testi-stars { color: var(--gold); font-size: 1rem; margin-bottom: 16px; letter-spacing: 2px; }
+.testi-quote {
+  font-size: .93rem; color: var(--muted);
+  line-height: 1.8; margin-bottom: 22px;
+  font-style: italic;
+}
+.testi-quote strong { color: var(--ink); font-style: normal; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 46px; height: 46px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: .9rem; color: var(--ink); flex-shrink: 0;
+}
+.testi-name { font-size: .9rem; font-weight: 700; color: var(--ink); }
+.testi-meta { font-size: .76rem; color: var(--muted); margin-top: 2px; }
+
+@media(max-width: 768px) { .testi-grid { grid-template-columns: 1fr; } }
+
+/* ═══════════════════════════════════════
+   KONTAKT
+═══════════════════════════════════════ */
+.kontakt-section {
+  padding: 100px 24px;
+  background: var(--ink);
+  position: relative; overflow: hidden;
+}
+.kontakt-section::before {
+  content: ''; position: absolute;
+  bottom: -100px; left: -100px; width: 500px; height: 500px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,151,59,.06), transparent 70%);
+}
+.kontakt-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: start;
+}
+.kontakt-left {}
+.kontakt-left .eyebrow { color: rgba(200,151,59,.7); }
+.kontakt-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; color: var(--white);
+  line-height: 1.15; margin-bottom: 20px;
+}
+.kontakt-h2 em { color: var(--gold); font-style: italic; }
+.kontakt-p { font-size: .97rem; color: rgba(255,255,255,.45); line-height: 1.85; margin-bottom: 32px; }
+.kontakt-info { display: flex; flex-direction: column; gap: 14px; }
+.ki-item {
+  display: flex; align-items: center; gap: 14px;
+  font-size: .9rem; color: rgba(255,255,255,.55);
+}
+.ki-icon {
+  width: 42px; height: 42px; border-radius: 10px; flex-shrink: 0;
+  background: rgba(200,151,59,.12);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+}
+.ki-item a { color: rgba(255,255,255,.55); text-decoration: none; }
+.ki-item a:hover { color: var(--gold); }
+
+.kontakt-form-wrap {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 20px; padding: 40px 36px;
+}
+.form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; font-weight: 700; color: var(--white);
+  margin-bottom: 6px;
+}
+.form-sub { font-size: .88rem; color: rgba(255,255,255,.38); margin-bottom: 24px; }
+.form-grid { display: flex; flex-direction: column; gap: 14px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.fg-group { display: flex; flex-direction: column; gap: 6px; }
+.fg-group label {
+  font-size: .72rem; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: rgba(255,255,255,.3);
+}
+.fg-group input, .fg-group textarea, .fg-group select {
+  background: rgba(255,255,255,.07);
+  border: 1.5px solid rgba(255,255,255,.1);
+  border-radius: 10px; padding: 12px 16px;
+  font-size: .9rem; color: var(--white);
+  font-family: 'Outfit', sans-serif; outline: none;
+  transition: border-color .2s;
+  -webkit-appearance: none; resize: vertical;
+}
+.fg-group input:focus, .fg-group textarea:focus, .fg-group select:focus {
+  border-color: var(--gold); background: rgba(255,255,255,.1);
+}
+.fg-group input::placeholder, .fg-group textarea::placeholder { color: rgba(255,255,255,.2); }
+.fg-group select option { background: #1a2535; color: var(--white); }
+.form-privacy {
+  display: flex; align-items: flex-start; gap: 9px;
+  font-size: .8rem; color: rgba(255,255,255,.35); line-height: 1.5;
+}
+.form-privacy input { width: 16px; height: 16px; accent-color: var(--gold); flex-shrink: 0; margin-top: 3px; }
+.form-privacy a { color: var(--gold); }
+.form-submit {
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border: none; color: var(--ink); font-family: 'Outfit', sans-serif;
+  font-size: 1rem; font-weight: 700;
+  padding: 15px 28px; border-radius: var(--rsm); cursor: pointer;
+  transition: all .2s; width: 100%;
+  box-shadow: 0 6px 24px rgba(200,151,59,.3);
+}
+.form-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(200,151,59,.45); }
+.form-trust { font-size: .74rem; color: rgba(255,255,255,.22); text-align: center; margin-top: 8px; }
+
+@media(max-width: 900px) {
+  .kontakt-inner { grid-template-columns: 1fr; gap: 48px; }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* ══════════════════════════════════════════
+   PENSION SECTION
+══════════════════════════════════════════ */
+.pension-section {
+  padding: 100px 28px;
+  background: var(--off);
+  position: relative; overflow: hidden;
+}
+.pension-section::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--gold), var(--gold2), var(--gold));
+}
+.pension-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 72px; align-items: start;
+}
+.pension-eyebrow {
+  font-size: .68rem; font-weight: 700; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 18px;
+}
+.pension-h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 900; color: var(--ink);
+  line-height: 1.2; margin-bottom: 24px;
+}
+.pension-h2 em { color: var(--gold); font-style: italic; }
+.pension-story { margin-bottom: 28px; }
+.pension-story p { font-size: .97rem; color: var(--muted); line-height: 1.85; margin-bottom: 12px; }
+.pension-story p strong { color: var(--ink); }
+.pension-stat-block {
+  background: var(--ink); border-radius: 18px;
+  padding: 28px 32px; margin-bottom: 28px;
+  position: relative; overflow: hidden;
+}
+.pension-stat-block::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 80% 50%, rgba(200,151,59,.12), transparent 65%);
+}
+.psb-number {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  font-weight: 900; color: var(--gold);
+  line-height: 1; letter-spacing: -.03em;
+  margin-bottom: 6px; position: relative; z-index: 1;
+}
+.psb-label {
+  font-size: .82rem; font-weight: 700; color: rgba(255,255,255,.55);
+  text-transform: uppercase; letter-spacing: 1px;
+  margin-bottom: 12px; position: relative; z-index: 1;
+}
+.psb-sub { font-size: .88rem; color: rgba(255,255,255,.38); line-height: 1.7; position: relative; z-index: 1; }
+.pension-quote { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 28px; }
+.pq-bar {
+  width: 3px; flex-shrink: 0;
+  background: linear-gradient(to bottom, var(--gold), rgba(200,151,59,.2));
+  border-radius: 2px; align-self: stretch; min-height: 60px;
+}
+.pension-quote p {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem; font-style: italic;
+  color: var(--ink); line-height: 1.65; margin-bottom: 10px;
+}
+.pq-author { display: flex; align-items: center; gap: 10px; font-size: .76rem; color: var(--muted); font-weight: 600; }
+.pq-author img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: center top; border: 2px solid var(--gold); }
+.btn-pension {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-weight: 700; font-size: .95rem;
+  padding: 14px 28px; border-radius: var(--rsm);
+  border: none; cursor: pointer; font-family: 'Outfit', sans-serif;
+  box-shadow: 0 6px 24px rgba(200,151,59,.3); transition: all .2s;
+}
+.btn-pension:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(200,151,59,.45); }
+.pension-compare {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 20px; overflow: hidden;
+  box-shadow: 0 4px 24px rgba(14,23,32,.08); margin-bottom: 16px;
+}
+.pc-header {
+  background: var(--ink); padding: 14px 24px;
+  font-size: .72rem; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; color: rgba(200,151,59,.7);
+}
+.pc-row {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+}
+.pc-row:last-child { border-bottom: none; }
+.pc-icon {
+  font-size: 1.3rem; flex-shrink: 0; margin-top: 2px;
+  width: 36px; height: 36px;
+  background: rgba(14,23,32,.05); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+}
+.pc-title { font-size: .9rem; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+.pc-text { font-size: .82rem; color: var(--muted); line-height: 1.6; }
+.pc-divider { height: 1px; background: var(--border); margin: 0 24px; }
+.pc-row-warn .pc-icon { background: rgba(220,53,69,.08); }
+.pc-row-warn .pc-title { color: #c0392b; }
+.pc-row-ok .pc-icon { background: rgba(12,172,106,.08); }
+.pc-row-ok .pc-title { color: var(--green); }
+.pension-cta-card {
+  background: linear-gradient(135deg, var(--ink), #1a2535);
+  border: 1px solid rgba(200,151,59,.25);
+  border-radius: 18px; padding: 28px 26px; text-align: center;
+}
+.pcc-icon { font-size: 2rem; margin-bottom: 12px; }
+.pcc-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem; font-weight: 700; color: var(--white);
+  margin-bottom: 8px; line-height: 1.3;
+}
+.pcc-text { font-size: .85rem; color: rgba(255,255,255,.4); line-height: 1.7; margin-bottom: 20px; }
+.pcc-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: var(--ink); font-weight: 700; font-size: .88rem;
+  padding: 11px 24px; border-radius: var(--rsm); transition: all .2s;
+}
+.pcc-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,151,59,.4); }
+@media(max-width: 900px) { .pension-inner { grid-template-columns: 1fr; gap: 48px; } }
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+.footer {
+  background: #080f18;
+  border-top: 1px solid rgba(255,255,255,.05);
+  padding: 60px 24px 28px;
+}
+.footer-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px; padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.footer-brand .nav-logo { margin-bottom: 16px; display: flex; }
+.footer-brand p {
+  font-size: .84rem; color: rgba(255,255,255,.3);
+  line-height: 1.75; max-width: 280px;
+}
+.footer-col h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: 2px;
+  text-transform: uppercase; color: rgba(255,255,255,.25);
+  margin-bottom: 16px;
+}
+.footer-col a {
+  display: block; font-size: .85rem; color: rgba(255,255,255,.4);
+  margin-bottom: 8px; transition: color .2s;
+}
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  max-width: 1100px; margin: 24px auto 0;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+  font-size: .76rem; color: rgba(255,255,255,.2);
+}
+.footer-verify {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(200,151,59,.08);
+  border: 1px solid rgba(200,151,59,.2);
+  border-radius: 20px; padding: 4px 12px;
+  font-size: .7rem; color: rgba(200,151,59,.6); font-weight: 600;
+  text-decoration: none;
+}
+.footer-verify:hover { border-color: var(--gold); color: var(--gold); }
+
+@media(max-width: 768px) {
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width: 480px) {
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════
+   STICKY CTA
+═══════════════════════════════════════ */
+.sticky-cta {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 990;
+  background: rgba(14,23,32,.95);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(200,151,59,.2);
+  padding: 14px 20px;
+  display: flex; align-items: center; justify-content: center; gap: 16px;
+  transform: translateY(100%);
+  transition: transform .4s ease;
+}
+.sticky-cta.visible { transform: translateY(0); }
+.sticky-cta p {
+  font-size: .9rem; color: rgba(255,255,255,.6); font-weight: 600;
+}
+.sticky-cta p strong { color: var(--white); }
+
+/* Scroll-to-top */
+.scroll-top {
+  position: fixed; bottom: 72px; right: 24px; z-index: 991;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; color: var(--ink);
+  box-shadow: 0 4px 16px rgba(200,151,59,.35);
+  opacity: 0; pointer-events: none;
+  transition: all .3s;
+}
+.scroll-top.visible { opacity: 1; pointer-events: auto; }
+.scroll-top:hover { transform: translateY(-3px); }
+
+/* ═══════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════ */
+.anim-up {
+  opacity: 0; transform: translateY(32px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.anim-up.visible { opacity: 1; transform: translateY(0); }
+.d1 { transition-delay: .1s; }
+.d2 { transition-delay: .2s; }
+.d3 { transition-delay: .3s; }
+
+/* Modal overlay */
+.modal-overlay {
+  display: none; position: fixed; inset: 0; z-index: 1000;
+  background: rgba(0,0,0,.6); backdrop-filter: blur(4px);
+  align-items: center; justify-content: center; padding: 20px;
+}
+.modal-overlay.open { display: flex; }
+.modal-content {
+  background: var(--white); border-radius: 20px;
+  padding: 40px 36px; max-width: 480px; width: 100%;
+  position: relative;
+}
+.modal-close {
+  position: absolute; top: 16px; right: 16px;
+  background: none; border: none; font-size: 1.4rem;
+  cursor: pointer; color: var(--muted);
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <a href="/" class="nav-logo">
+    <div class="nav-logo-badge">MF</div>
+    Mario Friedl
+  </a>
+  <ul class="nav-links">
+    <li><a href="#story">Meine Geschichte</a></li>
+    <li><a href="#leistungen">Leistungen</a></li>
+    <li class="nav-dropdown">
+      <a href="#seminare" class="nav-drop-btn">Events ▾</a>
+      <div class="nav-drop-menu">
+        <a href="business-seminar.html">🎯 Business Seminar</a>
+        <a href="info-abend.html">🍷 Info-Abend</a>
+      </div>
+    </li>
+    <li class="nav-dropdown">
+      <a href="#leistungen" class="nav-drop-btn">Themen ▾</a>
+      <div class="nav-drop-menu">
+        <a href="pensionsluecke.html">🔒 Pensionslücke</a>
+        <a href="karriere-check.html">📋 Karriere-Check</a>
+        <a href="gold-sparplan.html">🥇 Gold Sparplan</a>
+        <a href="immobilienfinanzierung-graz.html">🏡 Immobilienfinanzierung</a>
+      </div>
+    </li>
+    <li><a href="newsletter.html">Newsletter</a></li>
+    <li>
+      <a href="finanzwissen-test.html" class="nav-quiz-btn">
+        🧭 Teste dein Finanzwissen
+      </a>
+    </li>
+    <li><a href="#kontakt" class="nav-cta">Erstgespräch →</a></li>
+  </ul>
+  <button class="mobile-btn" id="mobileBtn" aria-label="Menü">☰</button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#story">Meine Geschichte</a>
+  <a href="#leistungen">Leistungen</a>
+  <a href="business-seminar.html">🎯 Business Seminar</a>
+  <a href="info-abend.html">🍷 Info-Abend</a>
+  <a href="pensionsluecke.html">🔒 Pensionslücke</a>
+  <a href="karriere-check.html">📋 Karriere-Check</a>
+  <a href="gold-sparplan.html">🥇 Gold Sparplan</a>
+  <a href="newsletter.html">Newsletter</a>
+  <a href="finanzwissen-test.html">🧭 Teste dein Finanzwissen</a>
+  <a href="#kontakt" class="m-cta">Kostenloses Erstgespräch →</a>
+</div>
+
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="top">
+
+  <!-- VOLLBREITES GRAZ-FOTO — gesamte Breite -->
+  <div class="hero-photo">
+    <img src="graz-uhrturm.jpg" alt="Graz Uhrturm – Finanzberatung Mario Friedl" fetchpriority="high">
+    <div class="hero-photo-overlay"></div>
+    <div class="hero-photo-badge">📍 Graz · Steiermark · Österreich</div>
+  </div>
+
+  <!-- INHALT: Links Text, Rechts Mario-Foto -->
+  <div class="hero-content">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-dot"></div>
+        Finanzberater Graz · FMA-registriert · GISA 35679738
+      </div>
+      <h1 class="hero-h1">
+        30 Tage gearbeitet.
+        <em>In ein paar Tagen ist das Geld wieder weg.</em>
+      </h1>
+      <p class="hero-hook">
+        Der Lohn kommt – und die ersten Abbucher waren schneller als du. Miete, Strom, Versicherung.<br><br>
+        Dann kommt noch was Unerwartetes dazu. Und plötzlich ist von einem ganzen Monat Arbeit fast nichts mehr übrig.<br><br>
+        Monat für Monat dasselbe Spiel. Ich weiß, wie sich das anfühlt – mir ging es genauso, bis mir ein Freund eine einzige Frage stellte:
+      </p>
+      <p class="hero-hook" style="font-family:'Playfair Display',serif; font-style:italic; color:var(--gold); font-size:1.1rem; margin-bottom:14px; max-width:480px;">
+        „Wie lange dauert es bei 1&nbsp;% Zinsen, bis aus einem Euro zwei werden?"
+      </p>
+      <p class="hero-hook" style="margin-bottom:36px; max-width:480px;">
+        Ich hab geraten – und lag komplett daneben. <strong>Was ich dann erfuhr, hat alles verändert.</strong>
+      </p>
+      <div class="hero-ctas">
+        <a href="#kontakt" class="btn-gold">📅 Kostenloses Erstgespräch</a>
+        <a href="finanzwissen-test.html" class="btn-ghost">🧭 Finanzwissen testen</a>
+      </div>
+      <div class="hero-trust">
+        <div class="ht-item"><div class="ht-icon">✓</div> FMA-konzessioniert</div>
+        <div class="ht-item"><div class="ht-icon">✓</div> Kein Bankberater</div>
+        <div class="ht-item"><div class="ht-icon">✓</div> € 0 Erstberatung</div>
+        <div class="ht-item"><div class="ht-icon">✓</div> Antwort in 24h</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Mario Foto -->
+    <div class="hero-right">
+      <img src="mario-desk.jpg" alt="Mario Friedl – Finanzberater Graz" class="hero-right-photo">
+      <div class="hero-right-overlay"></div>
+      <div class="hero-right-card">
+        <p class="hrc-quote">„Kein Trick. Kein Zufall. Nur ein Plan."</p>
+        <div class="hrc-stats">
+          <div>
+            <div class="hrc-stat-num">200+</div>
+            <div class="hrc-stat-lbl">Kunden</div>
+          </div>
+          <div>
+            <div class="hrc-stat-num">€ 0</div>
+            <div class="hrc-stat-lbl">Beratung</div>
+          </div>
+          <div>
+            <div class="hrc-stat-num">15+</div>
+            <div class="hrc-stat-lbl">Banken</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /hero-content -->
+
+</section>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker-wrap">
+  <div class="ticker-inner" id="tickerInner">
+    <div class="ticker-item"><div class="ticker-dot"></div> Kein Bankberater · keine Produktquoten</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Im FMA-Register eingetragen · GISA 35679738</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> 15+ Partnerbanken im Vergleich</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Kostenloses Erstgespräch</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Graz · Steiermark · Österreich</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Kein Bürotermin notwendig</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Kein Bankberater · keine Produktquoten</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Im FMA-Register eingetragen · GISA 35679738</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> 15+ Partnerbanken im Vergleich</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Kostenloses Erstgespräch</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Graz · Steiermark · Österreich</div>
+    <div class="ticker-item"><div class="ticker-dot"></div> Kein Bürotermin notwendig</div>
+  </div>
+</div>
+
+
+<!-- ══ STORY ══ -->
+<section class="story-section" id="story">
+  <div class="story-inner">
+
+    <div class="story-photo-wrap anim-up">
+      <img src="mario-berg.jpg" alt="Mario Friedl in den Bergen – Freiheit durch Plan" class="story-photo">
+      <div class="story-badge">
+        <div class="sb-num">2008</div>
+        <div class="sb-lbl">Wendepunkt</div>
+      </div>
+    </div>
+
+    <div class="story-text anim-up d1">
+      <div class="story-eyebrow">Meine Geschichte</div>
+      <h2 class="story-h2">
+        Mit 22. <em>€ 30.000 Schulden.</em><br>
+        Und einer Frage, die alles veränderte.
+      </h2>
+
+      <p class="story-p">
+        Jeden Monat dasselbe Spiel. Arbeiten, sparen, hoffen – und trotzdem reicht es nie. Mit 22 saß ich auf <em>30.000 € Schulden</em> und hab mich gefragt, wofür das alles.
+      </p>
+      <p class="story-p">
+        Dann stellte mir jemand eine Frage: Wie lange dauert es bei 1 % Zinsen, bis aus einem Euro zwei werden? Ich hab geraten. Die Antwort: rund 70 Jahre. In dem Moment hab ich verstanden – <strong>mein Geld verdoppelt sich nicht, es verliert an Wert.</strong>
+      </p>
+      <p class="story-p">
+        Am nächsten Tag wollte ich es genau wissen: Was bringen meine Sparformen eigentlich? Zwei Lebensversicherungen, ein Bausparer, ein Fonds bei der Bank – im Schnitt 1 bis 1,5 %. Ein paar Tage später hab ich alles gekündigt.
+      </p>
+      <p class="story-p">
+        Heute, einige Jahre später, mache ich genau das beruflich. Ich begleite Menschen auf demselben Weg, den ich damals selbst gegangen bin.
+      </p>
+
+      <div class="story-milestone">
+        <div class="wi-fact-icon">🎯</div>
+        <div>
+          <strong>Ich arbeite nur für dich.</strong>
+          Keine Quoten, keine Vorgaben, kein Arbeitgeber, dem ich Rechenschaft schulde. Nur du und dein Plan – das ist mein einziger Auftrag.
+        </div>
+      </div>
+      <div class="story-milestone">
+        <div>
+          <strong>€ 0 Erstgespräch.</strong>
+          Weil du zuerst verstehen sollst, ob und wie ich dir helfen kann – ohne jeden Druck.
+        </div>
+      </div>
+
+      <div class="story-cta">
+        <a href="#kontakt" class="btn-gold">Meine Geschichte weiterlesen →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══ SPAREN KOSTET GELD ══ -->
+<section style="background:var(--ink); color:var(--cream); padding:90px 0;">
+  <div class="container" style="max-width:760px;">
+    <div style="color:var(--gold2); font-weight:700; letter-spacing:.5px; text-transform:uppercase; font-size:.85rem; margin-bottom:14px;">Sparen kostet Geld</div>
+    <h2 style="font-family:'Playfair Display',serif; font-size:2.2rem; line-height:1.2; margin-bottom:28px;">
+      Stellst du dir die <em style="color:var(--gold2); font-style:italic;">richtigen Fragen?</em>
+    </h2>
+    <p style="font-size:1.12rem; line-height:1.7; margin-bottom:22px;">
+      Sparen kostet immer Geld – egal welchen Weg du gehst. Die Frage ist nur: Was bekommst du dafür?
+    </p>
+    <p style="font-size:1.12rem; line-height:1.7; margin-bottom:22px;">
+      10.000 € anlegen, 20 Jahre liegen lassen. Am Sparbuch bei 1 %: rund <strong>12.200 €</strong>. Breit gestreut bei 7 %: rund <strong>38.700 €</strong>. Differenz: <strong style="color:var(--gold2);">über 26.000 €.</strong>
+    </p>
+    <p style="font-size:1.12rem; line-height:1.7; margin-bottom:22px;">
+      Soviel kostet es, sich keine Stunde Zeit fürs eigene Geld zu nehmen.
+    </p>
+    <p style="font-size:1.12rem; line-height:1.7; margin-bottom:22px;">
+      Du hast ein Sparbuch mit 1 %, während die Inflation bei 3 % liegt? Dann baust du kein Vermögen auf – du verlierst. Nur so langsam, dass du es am Kontoauszug nicht siehst.
+    </p>
+    <p style="font-size:1.12rem; line-height:1.7; margin-bottom:34px;">
+      Niemand kauft ein Auto blind über willhaben. Beim eigenen Geld machen es die meisten andersrum.
+    </p>
+    <div style="background:var(--ink2); border-left:3px solid var(--gold); border-radius:10px; padding:26px 28px; margin-bottom:24px;">
+      <p style="font-size:1.12rem; line-height:1.6; margin-bottom:18px;">
+        Weißt du, welche Fragen du dir beim Sparen wirklich stellen solltest? Teste dein Finanzwissen in 2 Minuten.
+      </p>
+      <a href="finanzwissen-test.html" class="btn-gold">🧭 Finanzwissen testen →</a>
+    </div>
+    <p style="font-size:.82rem; line-height:1.5; opacity:.6;">
+      Beispielrechnung. 7 % ist ein langfristiger Durchschnittswert breiter Aktienmärkte und kein garantierter Ertrag.
+    </p>
+  </div>
+</section>
+
+
+<!-- ══ DREAM IMAGES ══ -->
+<section class="dream-section">
+  <div class="container">
+    <div class="dream-eyebrow">Was wäre möglich?</div>
+    <h2 class="dream-h2">
+      Stell dir vor, Geld wäre<br><em>kein Thema mehr.</em>
+    </h2>
+    <p class="dream-sub">
+      Für die einen heißt das: endlich mehr Zeit mit den Kindern. Für die anderen: raus aus dem Job, der sie auslaugt. Oder einfach – am Monatsende nicht mehr aufs Konto schauen müssen mit diesem flauen Gefühl.<br>Es geht nicht ums Geld. Es geht darum, was du tust, wenn es keine Rolle mehr spielt.
+    </p>
+
+    <div class="dream-grid anim-up">
+      <!-- Traumurlaub / Strand -->
+      <div class="dream-card dream-card-featured">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Traumurlaub am Strand" loading="lazy">
+        <div class="dream-card-overlay">
+          <div class="dco-label">Dein Traumurlaub</div>
+          <div class="dco-sub">Nicht irgendwann – sondern planbar.</div>
+        </div>
+      </div>
+
+      <!-- Haus -->
+      <div class="dream-card">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=700&q=80" alt="Haus mit Garten" loading="lazy">
+        <div class="dream-card-overlay">
+          <div class="dco-label">Haus mit Garten</div>
+          <div class="dco-sub">Dein Zuhause. Deine Entscheidung.</div>
+        </div>
+      </div>
+
+      <!-- Kindersparplan -->
+      <div class="dream-card">
+        <img src="kinder-sparplan.jpg" alt="Kindersparplan – Vorsorge für Kinder" loading="lazy">
+        <div class="dream-card-overlay">
+          <div class="dco-label">Vorsorge für dein Kind</div>
+          <div class="dco-sub">Ein guter Start für dein Kind oder Enkelkind.</div>
+        </div>
+      </div>
+
+      <!-- Traumauto / Freiheit -->
+      <div class="dream-card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700&q=80" alt="Traumauto Freiheit" loading="lazy">
+        <div class="dream-card-overlay">
+          <div class="dco-label">Dein Traumauto</div>
+          <div class="dco-sub">Der Wunsch, der immer wieder kommt.</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="dream-message">
+      „Geld gibt dir nicht alles. Aber es gibt dir die Freiheit zu wählen –<br>
+      <strong>was wirklich wichtig ist.</strong>"
+    </p>
+  </div>
+</section>
+
+
+<!-- ══ SEMINARE / CREDIBILITY ══ -->
+<section class="seminar-section" id="seminare">
+  <div class="seminar-grid anim-up">
+    <div class="seminar-photo">
+      <img src="seminar1.jpg" alt="Business Seminar Mario Friedl" loading="lazy">
+      <div class="seminar-photo-label">Business Seminar</div>
+      <a href="business-seminar.html" class="seminar-photo-btn">Business Seminar →</a>
+    </div>
+    <div class="seminar-photo">
+      <img src="info-abend-event.jpg" alt="Info-Abend Mario Friedl" loading="lazy">
+      <div class="seminar-photo-label">Info-Abend</div>
+      <a href="info-abend.html" class="seminar-photo-btn">Zum Info-Abend →</a>
+    </div>
+  </div>
+  <div class="seminar-text-wrap anim-up d1">
+    <div class="seminar-eyebrow">Live-Events &amp; Weiterbildung</div>
+    <h2 class="seminar-h2">
+      Du arbeitest mit mir –<br><em>und mit dem Rückhalt eines starken Teams.</em>
+    </h2>
+    <p class="seminar-p">
+      Hinter mir steht die EQUALITY EH GmbH – ein Team von Beratern, das österreichweit arbeitet. Für dich heißt das: die persönliche Betreuung von einem, der dich kennt, mit der Erfahrung und Stärke von vielen. Jeden Monat treffen sich Berater, Kunden und Menschen, die mehr wollen – bei Business Seminar oder Info-Abend.
+    </p>
+    <div style="color:var(--gold2); font-weight:700; font-size:.85rem; letter-spacing:.4px; text-transform:uppercase; margin-bottom:14px;">Gemeinsam bei EQUALITY EH</div>
+    <div class="impact-row">
+      <div class="impact-item">
+        <div class="impact-num" data-target="150" data-suffix="+">0</div>
+        <div class="impact-lbl">Berater österreichweit</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num" data-target="13000" data-suffix="+" data-label="13.000+">13.000+</div>
+        <div class="impact-lbl">Betreute Kunden</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num">€ 170 Mio</div>
+        <div class="impact-lbl">Investmentvermögen</div>
+      </div>
+      <div class="impact-item">
+        <div class="impact-num" data-target="15" data-suffix="+">0</div>
+        <div class="impact-lbl">Partnerbanken</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ══ PENSION TRIGGER ══ -->
+<section class="pension-section" id="pension">
+  <div class="pension-inner">
+
+    <!-- LEFT: Emotional text -->
+    <div class="pension-left anim-up">
+      <div class="pension-eyebrow">Pensionsvorsorge · Ein ehrliches Gespräch</div>
+      <h2 class="pension-h2">Die Pension ist weit weg.<br><em>Das Problem kommt trotzdem näher.</em></h2>
+
+      <div class="pension-story">
+        <p>Für die meisten ist die Pension weit weg – mir ging es früher genauso. Heute bin ich froh, dass ich früh angefangen hab.</p>
+        <p>Denn das eigentliche Problem ist nicht, dass im Schnitt 700 € im Monat fehlen. Es ist, dass in 20, 30 Jahren alles teurer ist: <strong>Was heute 700 € Miete kostet, sind dann schnell 1.200.</strong></p>
+      </div>
+
+      <!-- The core stat — visual punch -->
+      <div class="pension-stat-block">
+        <div class="psb-number">− € 700</div>
+        <div class="psb-label">weniger im Monat — im Durchschnitt</div>
+        <div class="psb-sub">Nach 45 Jahren Arbeit. 40 Stunden mehr Zeit pro Woche. Und plötzlich reicht das Geld gerade noch für die Fixkosten.</div>
+      </div>
+
+      <div class="pension-quote">
+        <div class="pq-bar"></div>
+        <p>„Ich bin 40 und kümmere mich längst darum. Nicht, weil's drängt – sondern weil's mit jedem Jahr leichter wird, je früher man anfängt."</p>
+        <div class="pq-author">
+          <img src="mario-profilbild.jpg" alt="Mario Friedl">
+          <span>Mario Friedl · Unabhängiger Finanzberater Graz</span>
+        </div>
+      </div>
+
+      <a href="pensionsluecke.html" class="btn-pension">🔒 Meine Pensionslücke berechnen →</a>
+    </div>
+
+    <!-- RIGHT: Visual cards -->
+    <div class="pension-right anim-up d1">
+
+      <div class="pension-compare">
+        <div class="pc-header">Was sich nach der Pension ändert</div>
+
+        <div class="pc-row">
+          <div class="pc-icon">⏰</div>
+          <div class="pc-content">
+            <div class="pc-title">40 Stunden mehr Zeit</div>
+            <div class="pc-text">Pro Woche – plötzlich. Die Freiheit, die du dir immer gewünscht hast.</div>
+          </div>
+        </div>
+
+        <div class="pc-divider"></div>
+
+        <div class="pc-row pc-row-warn">
+          <div class="pc-icon">💸</div>
+          <div class="pc-content">
+            <div class="pc-title">Im Schnitt € 700 weniger</div>
+            <div class="pc-text">Pro Monat fehlen – ohne private Vorsorge.</div>
+          </div>
+        </div>
+
+        <div class="pc-row pc-row-warn">
+          <div class="pc-icon">🏠</div>
+          <div class="pc-content">
+            <div class="pc-title">Fixkosten bleiben gleich</div>
+            <div class="pc-text">Miete, Strom, Versicherung – aber weniger Geld dafür.</div>
+          </div>
+        </div>
+
+        <div class="pc-divider"></div>
+
+        <div class="pc-row pc-row-ok">
+          <div class="pc-icon">✅</div>
+          <div class="pc-content">
+            <div class="pc-title">Mit einem Plan: kein Problem</div>
+            <div class="pc-text">Wer früh anfängt, muss wenig zurücklegen. Je früher, desto leichter.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Card -->
+      <div class="pension-cta-card">
+        <div class="pcc-icon">🔒</div>
+        <div class="pcc-title">Wie groß ist deine Pensionslücke?</div>
+        <div class="pcc-text">Berechne in 2 Minuten, wie viel dir im Ruhestand monatlich fehlen würde – und was du jetzt tun kannst.</div>
+        <a href="pensionsluecke.html" class="pcc-btn">Jetzt berechnen →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ LEISTUNGEN ══ -->
+<section class="leistungen-section" id="leistungen">
+  <div class="section-header anim-up">
+    <div class="eyebrow">Was ich für dich tue</div>
+    <h2 class="h-display">Finanzberatung, <em>die zu dir passt.</em></h2>
+    <p class="section-sub">Du hast hart gearbeitet für dein Geld. Es verdient einen Plan, der genauso hart für dich arbeitet.</p>
+  </div>
+  <div class="leist-grid">
+    <div class="leist-card anim-up d1">
+      <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=75" alt="Kredit & Finanzierung" class="leist-img" loading="lazy">
+      
+      <div class="leist-title">Immobilienfinanzierung</div>
+      <p class="leist-text">Immobilienfinanzierung, anders gedacht. Ein Weg, bei dem deine Rate doppelt arbeitet: fürs Haus und für dich.<br><span style="opacity:.7; font-size:.92em;">15+ Partnerbanken im Vergleich</span></p>
+      <a href="immobilienfinanzierung-graz.html" class="leist-link">Mehr erfahren →</a>
+    </div>
+    <div class="leist-card anim-up d2">
+      <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&q=75" alt="Geldanlage – Bulle und Bär" class="leist-img" loading="lazy">
+      
+      <div class="leist-title">Geldanlage &amp; Investment</div>
+      <p class="leist-text">Zugang zu BlackRock, Vanguard, Amundi. Breit gestreut, transparent – damit dein Geld endlich für dich arbeitet.</p>
+      <a href="#kontakt" class="leist-link">Erstgespräch →</a>
+    </div>
+    <div class="leist-card anim-up d3">
+      <img src="https://images.unsplash.com/photo-1434626881859-194d67b2b86f?w=600&q=75" alt="Pensionsvorsorge" class="leist-img" loading="lazy">
+      
+      <div class="leist-title">Pensionsvorsorge</div>
+      <p class="leist-text">Pensionslücke berechnen, private Vorsorge aufbauen. Je früher du anfängst, desto leichter geht's.</p>
+      <a href="#kontakt" class="leist-link">Erstgespräch →</a>
+    </div>
+    <div class="leist-card anim-up d1">
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=75" alt="Versicherungscheck" class="leist-img" loading="lazy">
+      
+      <div class="leist-title">Versicherungs-Check (neutral)</div>
+      <p class="leist-text">Du weißt nicht, ob deine Versicherungen passen? Ich schau sie mir neutral an – Kosten, Nutzen, Lücken – damit du endlich einen klaren Vergleich hast.</p>
+      <a href="#kontakt" class="leist-link">Erstgespräch →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ WHY ══ -->
+<section class="why-section" id="warum">
+  <div class="container">
+    <div class="section-header anim-up">
+      <div class="eyebrow">Der Unterschied, der zählt</div>
+      <h2 class="h-display">Beratung, die wirklich<br><em>für dich arbeitet.</em></h2>
+      <p class="section-sub" style="color:rgba(255,255,255,.4)">Es gibt Berater, die einem Arbeitgeber verpflichtet sind. Und solche, die nur dir verpflichtet sind. Ich bin das Zweite.</p>
+    </div>
+
+    <!-- Vergleich: Gebunden vs. Unabhängig -->
+    <div class="why-compare anim-up d1">
+      <div class="wc-col wc-bound">
+        <div class="wc-header">
+          <div class="wc-icon">🔗</div>
+          <div class="wc-title">Gebundener Berater</div>
+          <div class="wc-sub">Verpflichtet gegenüber seinem Arbeitgeber</div>
+        </div>
+        <ul class="wc-list">
+          <li class="wc-item wc-neg"><span class="wc-dot"></span>Empfiehlt Produkte aus einem begrenzten Sortiment</li>
+          <li class="wc-item wc-neg"><span class="wc-dot"></span>Arbeitet mit internen Zielvorgaben und Quoten</li>
+          <li class="wc-item wc-neg"><span class="wc-dot"></span>Vergütung hängt oft vom verkauften Produkt ab</li>
+          <li class="wc-item wc-neg"><span class="wc-dot"></span>Dein Ziel und sein Ziel müssen nicht identisch sein</li>
+        </ul>
+      </div>
+      <div class="wc-col wc-free">
+        <div class="wc-badge">Das bin ich</div>
+        <div class="wc-header">
+          <div class="wc-icon">🦅</div>
+          <div class="wc-title">Unabhängiger Berater</div>
+          <div class="wc-sub">Verpflichtet nur gegenüber dir</div>
+        </div>
+        <ul class="wc-list">
+          <li class="wc-item wc-pos"><span class="wc-dot"></span>Zugang zu allen Anbietern am Markt – ich wähle das Beste für dich</li>
+          <li class="wc-item wc-pos"><span class="wc-dot"></span>Keine Produktquoten, keine internen Vorgaben</li>
+          <li class="wc-item wc-pos"><span class="wc-dot"></span>FMA-registriert – öffentlich prüfbar (GISA 35679738)</li>
+          <li class="wc-item wc-pos"><span class="wc-dot"></span>Mein Ziel ist dein Ziel – dass dein Geld für dich arbeitet, nicht gegen dich</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Emotionale Karten -->
+    <div class="why-grid" style="margin-top:48px">
+      <div class="why-card anim-up d1">
+        <div class="why-icon">🎯</div>
+        <h3>Nur dein Ziel zählt</h3>
+        <p>Ich habe keine Produktvorgaben, keinen Arbeitgeber, dem ich Quoten erfüllen muss. Mein einziger Auftrag: deinen Plan zu finden.</p>
+      </div>
+      <div class="why-card anim-up d2">
+        <div class="why-icon">🔓</div>
+        <h3>Volle Freiheit bei der Auswahl</h3>
+        <p>15+ Partnerbanken für Finanzierungen, Zugang zu BlackRock, Vanguard, Amundi – ich vergleiche für dich, ohne Bindung an einen Anbieter.</p>
+      </div>
+      <div class="why-card anim-up d3">
+        <div class="why-icon">🤲</div>
+        <h3>Beratung auf Augenhöhe</h3>
+        <p>Kein Fachjargon, kein Druck, kein Bürotermin nötig. Du verstehst jeden Schritt – und entscheidest selbst, wann und wie es weitergeht.</p>
+      </div>
+      <div class="why-card anim-up d1">
+        <div class="why-icon">💎</div>
+        <h3>€ 0 Erstgespräch</h3>
+        <p>Das erste Gespräch kostet dich nichts. Kein Haken, kein Druck. Du siehst zuerst, was ich dir zeigen kann – dann entscheidest du.</p>
+      </div>
+      <div class="why-card anim-up d2">
+        <div class="why-icon">🏛️</div>
+        <h3>Staatlich zugelassen & geprüft</h3>
+        <p>Im FMA-Register öffentlich einsehbar (GISA 35679738). Vollständige Transparenz – du kannst alles selbst prüfen.</p>
+      </div>
+      <div class="why-card anim-up d3">
+        <div class="why-icon">📍</div>
+        <h3>Graz & Steiermark – für dich</h3>
+        <p>Ich lebe und arbeite hier. Ich kenne diesen Markt, diese Menschen, diese Region – und bin langfristig für dich da.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ PROCESS ══ -->
+<section class="process-section" id="ablauf">
+  <div class="container">
+    <div class="section-header anim-up">
+      <div class="eyebrow">So funktioniert es</div>
+      <h2 class="h-display">Von null zum <em>eigenen Plan.</em></h2>
+      <p class="section-sub">In 5 einfachen Schritten – ohne Fachjargon, ohne Druck.</p>
+    </div>
+    <div class="process-timeline">
+      <div class="process-step anim-up d1">
+        <div class="step-dot">1</div>
+        <div class="step-content">
+          <h3>Erstgespräch vereinbaren</h3>
+          <p>Kostenlos, unverbindlich, online oder telefonisch. Du sagst mir, wo du stehst und was du dir wünschst.</p>
+        </div>
+      </div>
+      <div class="process-step anim-up d2">
+        <div class="step-dot">2</div>
+        <div class="step-content">
+          <h3>Situation analysieren</h3>
+          <p>Wir legen alles auf den Tisch – Einkommen, Absicherung, Ziele. Ohne Wertung, nur Fakten.</p>
+        </div>
+      </div>
+      <div class="process-step anim-up d3">
+        <div class="step-dot">3</div>
+        <div class="step-content">
+          <h3>Deinen Plan entwickeln</h3>
+          <p>Ich erarbeite konkrete Strategien – genau auf deine Ziele und dein Leben zugeschnitten.</p>
+        </div>
+      </div>
+      <div class="process-step anim-up d1">
+        <div class="step-dot">4</div>
+        <div class="step-content">
+          <h3>Gemeinsam entscheiden</h3>
+          <p>Du verstehst jeden Schritt. Keine Unterschrift ohne dein volles Verständnis. Kein Druck.</p>
+        </div>
+      </div>
+      <div class="process-step anim-up d2">
+        <div class="step-dot">5</div>
+        <div class="step-content">
+          <h3>Langfristig begleiten</h3>
+          <p>Ich bleibe dein Ansprechpartner – bei Veränderungen, Fragen und neuen Zielen. Dauerhaft.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="testi-section">
+  <div class="container">
+    <div class="section-header anim-up">
+      <div class="eyebrow">Was andere sagen</div>
+      <h2 class="h-display">Echte Menschen. <em>Echte Veränderungen.</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card anim-up d1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">„Ich hatte jahrelang dasselbe Gefühl – es reicht irgendwie nie. Mario hat mir gezeigt, dass ich <strong>gar nicht so weit weg von meinen Zielen bin</strong>. Jetzt habe ich zum ersten Mal einen echten Plan."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SK</div>
+          <div>
+            <div class="testi-name">Sandra K.</div>
+            <div class="testi-meta">Angestellte, Graz · Pensionsvorsorge &amp; Geldanlage</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card anim-up d2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">„Bei der Bank hab ich immer das Gefühl gehabt, dass mir jemand etwas verkaufen will. Bei Mario war das <strong>komplett anders</strong>. Er hat erklärt, verglichen und nichts aufgezwungen."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">TM</div>
+          <div>
+            <div class="testi-name">Thomas M.</div>
+            <div class="testi-meta">Handwerksmeister, Steiermark · Immobilienfinanzierung</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card anim-up d3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">„Das kostenlose Erstgespräch war kein Trick. Wirklich kein Druck. Und am Ende hab ich endlich <strong>verstanden, was mit meinem Geld passiert</strong>."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">LP</div>
+          <div>
+            <div class="testi-name">Lisa P.</div>
+            <div class="testi-meta">Lehrerin, Graz · Versicherungscheck &amp; Vorsorge</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ KONTAKT ══ -->
+<section class="kontakt-section" id="kontakt">
+  <div class="kontakt-inner">
+    <div class="kontakt-left anim-up">
+      <div class="eyebrow">Lass uns reden</div>
+      <h2 class="kontakt-h2">
+        Du kennst die Frage jetzt.<br><em>Jetzt ist dein Schritt.</em>
+      </h2>
+      <p class="kontakt-p">
+        Du hast bis hierher gelesen – das sagt mir, dass da etwas ist, das sich verändern soll. Kein Bürotermin. Kein Druck. Erzähl mir, wo du stehst. Ich zeige dir, was möglich ist.
+      </p>
+      <div class="kontakt-info">
+        <div class="ki-item">
+          <div class="ki-icon">📍</div>
+          Herrgottwiesgasse 119/1, 8020 Graz
+        </div>
+        <div class="ki-item">
+          <div class="ki-icon">📞</div>
+          <a href="tel:+436605256328">+43 660 5256328</a>
+        </div>
+        <div class="ki-item">
+          <div class="ki-icon">✉️</div>
+          <a href="mailto:mario.friedl@equality-co.at">mario.friedl@equality-co.at</a>
+        </div>
+        <div class="ki-item" style="margin-top:8px">
+          <div class="ki-icon">🏛️</div>
+          <span style="font-size:.82rem;line-height:1.6">FMA-Register · GISA 35679738<br>EQUALITY EH GmbH · FN 462897 g<br>Haftungsdach: TopTen / FiNUM.Private Finance AG</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="kontakt-form-wrap anim-up d1">
+      <div class="form-title">Erstgespräch anfragen</div>
+      <div class="form-sub">Ich melde mich innerhalb von 24 Stunden bei dir.</div>
+      <form class="form-grid" action="https://formspree.io/f/mdagqzag" method="POST">
+        <input type="hidden" name="_subject" value="Erstgespräch Anfrage">
+        <div class="form-row">
+          <div class="fg-group">
+            <label>Vorname *</label>
+            <input type="text" name="vorname" placeholder="Max" required>
+          </div>
+          <div class="fg-group">
+            <label>Nachname *</label>
+            <input type="text" name="nachname" placeholder="Mustermann" required>
+          </div>
+        </div>
+        <div class="fg-group">
+          <label>E-Mail *</label>
+          <input type="email" name="email" placeholder="deine@email.at" required>
+        </div>
+        <div class="fg-group">
+          <label>Telefon</label>
+          <input type="tel" name="telefon" placeholder="+43 ...">
+        </div>
+        <div class="fg-group">
+          <label>Mich interessiert</label>
+          <select name="thema">
+            <option value="">Bitte wählen …</option>
+            <option>Geldanlage &amp; Investment</option>
+            <option>Pensionsvorsorge</option>
+            <option>Immobilienfinanzierung</option>
+            <option>Versicherungs-Check</option>
+            <option>Allgemeines Erstgespräch</option>
+          </select>
+        </div>
+        <div class="fg-group">
+          <label>Nachricht</label>
+          <textarea name="nachricht" rows="3" placeholder="Optional – was soll ich wissen?"></textarea>
+        </div>
+        <div class="form-privacy">
+          <input type="checkbox" id="kontaktPrivacy" required>
+          <label for="kontaktPrivacy">Ich akzeptiere die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>. Meine Daten werden vertraulich behandelt und nicht weitergegeben.</label>
+        </div>
+        <button type="submit" class="form-submit">📅 Erstgespräch anfragen →</button>
+        <div class="form-trust">🔒 Verschlüsselt · Kostenlos · Kein Druck</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:16px">
+        <div class="nav-logo-badge">MF</div>
+        Mario Friedl
+      </div>
+      <p>Unabhängiger Finanzberater in Graz und der Steiermark. FMA-registriert (GISA 35679738). Kein Bankberater. Keine Produktquoten.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Leistungen</h4>
+      <a href="immobilienfinanzierung-graz.html">Immobilienfinanzierung</a>
+      <a href="#leistungen">Geldanlage</a>
+      <a href="#leistungen">Pensionsvorsorge</a>
+      <a href="#leistungen">Versicherungscheck</a>
+    </div>
+    <div class="footer-col">
+      <h4>Mehr</h4>
+      <a href="business-seminar.html">Business Seminar</a>
+      <a href="newsletter.html">Newsletter</a>
+      <a href="gold-sparplan.html">Gold Sparplan</a>
+      <a href="info-abend.html">Info-Abend</a>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="https://www.fma.gv.at/finanzdienstleister/wertpapierdienstleister/abfrage-vgv-und-wpv/" target="_blank" rel="noopener">FMA-Eintrag ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 EQUALITY EH GmbH · FN 462897 g · Haftungsdach: TopTen / FiNUM.Private Finance AG</span>
+    <a href="https://www.fma.gv.at/finanzdienstleister/wertpapierdienstleister/abfrage-vgv-und-wpv/" target="_blank" class="footer-verify">🏛️ GISA 35679738 · FMA-verifiziert</a>
+  </div>
+</footer>
+
+
+<!-- ══ STICKY CTA ══ -->
+<div class="sticky-cta" id="stickyCta">
+  <p><strong>Kostenloses Erstgespräch</strong> – kein Druck, kein Bürotermin.</p>
+  <a href="#kontakt" class="btn-gold" style="padding:10px 20px;font-size:.88rem">Jetzt anfragen →</a>
+</div>
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Nach oben">↑</button>
+
+
+<script>
+/* ── MOBILE MENU ── */
+const mobileBtn = document.getElementById('mobileBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+/* ── SCROLL EFFECTS ── */
+const stickyCta = document.getElementById('stickyCta');
+const scrollTop = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  stickyCta.classList.toggle('visible', y > 600);
+  scrollTop.classList.toggle('visible', y > 400);
+});
+
+/* ── ANIMATION OBSERVER ── */
+const animEls = document.querySelectorAll('.anim-up');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+animEls.forEach(el => observer.observe(el));
+
+/* ── COUNTER ANIMATION ── */
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const suffix = el.dataset.suffix || '';
+  const label = el.dataset.label || null;
+  if (label) { el.textContent = label; return; } // static label like 13k+
+  const dur = 1600;
+  const step = target / (dur / 16);
+  let cur = 0;
+  const t = setInterval(() => {
+    cur = Math.min(cur + step, target);
+    el.textContent = Math.round(cur) + suffix;
+    if (cur >= target) clearInterval(t);
+  }, 16);
+}
+const counterObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('[data-target]').forEach(el => animateCounter(el));
+      counterObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.4 });
+const impactRow = document.querySelector('.impact-row');
+if (impactRow) counterObs.observe(impactRow);
+
+/* ── QUIZ LOGIC ── */
+const questions = document.querySelectorAll('.quiz-q');
+const quizLead = document.getElementById('quizLead');
+const quizResult = document.getElementById('quizResult');
+const qpFill = document.getElementById('qpFill');
+const qpLabel = document.getElementById('qpLabel');
+const TOTAL_Q = questions.length;
+
+let currentQ = 0;
+let answers = [];
+let scores = [];
+
+function showQuestion(idx) {
+  questions.forEach(q => q.classList.remove('active'));
+  quizLead.classList.remove('active');
+  quizResult.classList.remove('active');
+
+  if (idx < TOTAL_Q) {
+    questions[idx].classList.add('active');
+    const pct = (idx / TOTAL_Q) * 100;
+    qpFill.style.width = pct + '%';
+    qpLabel.textContent = `Frage ${idx + 1} von ${TOTAL_Q}`;
+  } else {
+    qpFill.style.width = '100%';
+    qpLabel.textContent = 'Fast fertig!';
+    quizLead.classList.add('active');
+  }
+  currentQ = idx;
+}
+
+// Option selection
+questions.forEach((qEl, qIdx) => {
+  const opts = qEl.querySelectorAll('.qopt');
+  const nextBtn = qEl.querySelector('.qbtn-next');
+  const backBtn = qEl.querySelector('.qbtn-back');
+
+  opts.forEach(opt => {
+    opt.addEventListener('click', () => {
+      opts.forEach(o => o.classList.remove('selected'));
+      opt.classList.add('selected');
+      answers[qIdx] = opt.dataset.val;
+      scores[qIdx] = parseInt(opt.dataset.val) || 0;
+      nextBtn.disabled = false;
+    });
+  });
+
+  nextBtn?.addEventListener('click', () => {
+    if (!answers[qIdx]) return;
+    showQuestion(qIdx + 1);
+  });
+
+  backBtn?.addEventListener('click', () => {
+    if (currentQ > 0) showQuestion(currentQ - 1);
+  });
+});
+
+// Form submit → show result
+const quizForm = document.getElementById('quizForm');
+quizForm?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  document.getElementById('quizAnswersField').value = JSON.stringify(answers);
+
+  // Try submit
+  try {
+    const fd = new FormData(quizForm);
+    await fetch(quizForm.action, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
+  } catch (_) {}
+
+  showResult();
+});
+
+function showResult() {
+  questions.forEach(q => q.classList.remove('active'));
+  quizLead.classList.remove('active');
+  quizResult.classList.add('active');
+  qpFill.style.width = '100%';
+  qpLabel.textContent = 'Abgeschlossen ✓';
+
+  const totalScore = scores.reduce((a, b) => a + b, 0);
+  const maxScore = TOTAL_Q * 3;
+  const pct = totalScore / maxScore;
+  const wantsCall = answers[6] === 'yes' || answers[6] === 'maybe';
+
+  let emoji, badge, title, text;
+
+  if (pct < 0.35) {
+    emoji = '🌱';
+    badge = 'Der Starter';
+    title = 'Du stehst am Anfang – und das ist gut so.';
+    text = 'Viele Menschen sind in genau deiner Situation. Du weißt, dass sich etwas ändern sollte – aber noch nicht wie. Genau dafür bin ich da. Ein einziges Gespräch kann dir zeigen, welche ersten Schritte wirklich Sinn ergeben.';
+  } else if (pct < 0.65) {
+    emoji = '📈';
+    badge = 'Der Aufsteiger';
+    title = 'Du bist auf dem Weg – aber noch nicht am Ziel.';
+    text = 'Du hast schon das eine oder andere getan – aber es fehlt noch ein roter Faden. Mit einem klaren Plan könntest du deutlich mehr aus deiner Situation machen. Lass uns gemeinsam schauen, was noch möglich ist.';
+  } else {
+    emoji = '🏆';
+    badge = 'Der Stratege';
+    title = 'Du bist bereits gut aufgestellt – aber Luft nach oben gibt es immer.';
+    text = 'Respekt – du hast dich ernsthaft mit deiner finanziellen Situation auseinandergesetzt. Ein unabhängiger Check kann helfen, Lücken zu finden oder Optimierungspotenzial aufzudecken, das du noch nicht auf dem Schirm hast.';
+  }
+
+  document.getElementById('qrEmoji').textContent = emoji;
+  document.getElementById('qrBadge').textContent = badge;
+  document.getElementById('qrTitle').textContent = title;
+  document.getElementById('qrText').textContent = text + (wantsCall ? '\n\nDu hast angegeben, dass ein kostenloses Gespräch in Frage kommen würde. Ich freue mich darauf – melde dich einfach.' : '');
+
+  // Score bars
+  const categories = [
+    { label: 'Geldanlage', score: scores[0] || 1 },
+    { label: 'Pensionsvorsorge', score: scores[1] || 1 },
+    { label: 'Zielsetzung', score: scores[2] || 1 },
+    { label: 'Versicherung', score: scores[4] || 1 },
+  ];
+  const barsHtml = categories.map(c => {
+    const w = Math.round((c.score / 3) * 100);
+    return `<div class="qr-bar-row">
+      <div class="qr-bar-label"><span>${c.label}</span><span>${c.score}/3</span></div>
+      <div class="qr-bar-track"><div class="qr-bar-fill" style="width:0%" data-width="${w}%"></div></div>
+    </div>`;
+  }).join('');
+  document.getElementById('qrBars').innerHTML = barsHtml;
+
+  // Animate bars
+  setTimeout(() => {
+    document.querySelectorAll('.qr-bar-fill').forEach(b => {
+      b.style.width = b.dataset.width;
+    });
+  }, 100);
+}
+
+function resetQuiz() {
+  answers = [];
+  scores = [];
+  document.querySelectorAll('.qopt').forEach(o => o.classList.remove('selected'));
+  document.querySelectorAll('.qbtn-next').forEach(b => b.disabled = true);
+  showQuestion(0);
+}
+</script>
+
+</body>
+</html>
